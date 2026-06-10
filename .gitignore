@@ -1,0 +1,18 @@
+# 忽略所有的 3D 模型和图片
+*.ply
+*.png
+*.jpg
+outputs/
+
+# 忽略模型权重和检查点
+checkpoints/
+*.safetensors
+*.ckpt
+*.bin
+
+# 忽略 Python 缓存
+__pycache__/
+*.pyc
+
+# 忽略历史实验代码 (如果你不想开源你踩坑的代码)
+archive/
